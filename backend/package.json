@@ -1,0 +1,16 @@
+{
+  "name": "trinethra-backend",
+  "version": "1.0.0",
+  "description": "Backend API for DeepThought Trinethra Supervisor Feedback Analyzer",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "mongoose": "^9.6.3",
+    "node-fetch": "^3.3.2"
+  }
+}
